@@ -64,7 +64,7 @@ analysis:
   task: rhe
   rhe:
     method: ordinary
-    probes: 32
+    probes: 512
     seed: 4401
 execution:
   solver: sparse_direct
