@@ -4601,28 +4601,6 @@
     ]
   },
   {
-    "objectID": "gsuite/index.html",
-    "href": "gsuite/index.html",
-    "title": "gsuite",
-    "section": "",
-    "text": "Choose a model for your records and try a five-trait example.\n\n\n\nFind a tutorial on genotype preparation, association mapping, genomic prediction or pathways.\n\n\n\nInstall the public R packages or check access to the licensed standalone application.\n\n\n\n\nMethods, validation and technical reference\n\n\nMethod guides and mixed-model theory\nModel catalogue and R capabilities\nSoftware validation and runtime benchmarks\nLibrary architecture and software access",
-    "crumbs": [
-      "gsuite",
-      "Overview"
-    ]
-  },
-  {
-    "objectID": "gsuite/index.html#what-can-gsuite-do",
-    "href": "gsuite/index.html#what-can-gsuite-do",
-    "title": "gsuite",
-    "section": "",
-    "text": "Choose a model for your records and try a five-trait example.\n\n\n\nFind a tutorial on genotype preparation, association mapping, genomic prediction or pathways.\n\n\n\nInstall the public R packages or check access to the licensed standalone application.\n\n\n\n\nMethods, validation and technical reference\n\n\nMethod guides and mixed-model theory\nModel catalogue and R capabilities\nSoftware validation and runtime benchmarks\nLibrary architecture and software access",
-    "crumbs": [
-      "gsuite",
-      "Overview"
-    ]
-  },
-  {
     "objectID": "support.html",
     "href": "support.html",
     "title": "Report a bug / Request a feature",
@@ -9119,6 +9097,17 @@
       "gsuite",
       "Theory notes",
       "15. Large-scale phenomics"
+    ]
+  },
+  {
+    "objectID": "gsuite/index.html",
+    "href": "gsuite/index.html",
+    "title": "gsuite",
+    "section": "",
+    "text": "gsuite\n\n\n\nStatistical genetics. Connected.From genetic datato better decisions.Tools for genetic evaluation, genomic analysis and simulation. Built for researchers and breeding teams, with the science open to inspection.\nChoose how you want to work\n\nFor genetic evaluation · Licensed softwareStandalone applicationEstimate variance components and predict breeding values with a dedicated mixed-model application.Explore the application\nFor genomic research · Public packagesR packagesBring focused tools for association, fine-mapping, genomic prediction and more into your R workflow.Explore the R packages\n\n\nThe platform we are buildingA connected workflow.Your data stays yours.Our direction is an end-to-end breeding platform. Each breeding organisation will manage its own pedigree, phenotype and genotype records in a private database. Individual components are available today; the connected platform is in development.\nOrganise the dataConnect pedigrees, phenotypes and genotypes with clear provenance.\nEvaluate candidatesEstimate genetic parameters and predict breeding values.\nPlan the next generationConnect predictions to mating or crossing plans and simulation.\nUnderstand progressFollow genetic gain, diversity and results across generations.\n\nTwo ways into GeneSuiteChoose the toolsfor your work.A dedicated application for genetic evaluation, and focused R packages for research. Public guides explain methods, access conditions and qualification limits.\n\nStandalone applicationGenetic evaluation, at scale.Work with mixed models for animal and plant populations using documented model specifications and reproducible analysis recipes.Variance component estimationBreeding value predictionDocumented YAML model recipesBrowse model guidesSoftware access & licensing\nR packagesBuild your own analysis.Use individual-level data or GWAS summary statistics in focused packages. Check release status and method coverage for each package.Association and fine-mapping: glma, gmapPrediction and Bayesian analysis: gscore, gbayesGenetic correlation and enrichment: gcorr, gseaExplore package accessRead the tutorials\n\nIn practice · gpctGenomic predictionin cattle and maize.A concrete starting point: compare prediction methods on shared validation folds and inspect accuracy, calibration, runtime and memory use.Explore the prediction benchmarkThe wider ecosystem connects this work with simulation in gsim and genomic association and annotation in gact.Discover gsimDiscover gact",
+    "crumbs": [
+      "gsuite",
+      "Overview"
     ]
   }
 ]

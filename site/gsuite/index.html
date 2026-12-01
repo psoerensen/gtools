@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Choose a model, follow a genomic analysis in R, or find the software.">
+<meta name="description" content="Tools for genetic evaluation, genomic analysis and simulation. Explore the licensed standalone application or public R packages.">
 
 <title>gsuite – gtools</title>
 <style>
@@ -27,194 +27,69 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */
   vertical-align: middle;
 }
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabby.min.js"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-html-640605f58ae58ee79329c070719e555b.min.css" rel="stylesheet" append-hash="true" data-mode="light">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b1fe137b0bd05fc9eb8c1a3acc54f640.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
-  "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
-    "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
-  }
-}</script>
 
 
 <link rel="stylesheet" href="../gsuite/website/styles.css">
+<link rel="stylesheet" href="website/homepage.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
-
-<div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">gtools</span>
-    </a>
-  </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../index.html">
-<span class="menu-text">Home</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link active" href="../gsuite/index.html" aria-current="page">
-<span class="menu-text">gsuite</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gsim/">
-<span class="menu-text">gsim</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gact/">
-<span class="menu-text">gact</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gpct/">
-<span class="menu-text">gpct</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gteach/">
-<span class="menu-text">gteach</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../help.html#help-me-use-gsuite">
-<span class="menu-text">Help me use gsuite</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../help.html#report-a-bug-or-suggest-a-feature">
-<span class="menu-text">Report a bug or suggest a feature</span></a>
-  </li>
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="https://github.com/psoerensen/gtools">
-<span class="menu-text">GitHub</span></a>
-  </li>
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-</div>
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
-<!-- sidebar -->
-<!-- margin-sidebar -->
-
-<!-- main -->
-<main class="content" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">gsuite</h1>
-<p class="subtitle lead">Genetic evaluation and genomic analysis</p>
-</div>
-
-<div>
-  <div class="description">
-    Choose a model, follow a genomic analysis in R, or find the software.
-  </div>
-</div>
+<body>
 
 
-<div class="quarto-title-meta">
-
-
-
-
-  </div>
-
+<header id="title-block-header">
 
 
 </header>
 
 
-<section id="what-can-gsuite-do" class="level2">
-<h2 class="anchored" data-anchor-id="what-can-gsuite-do">What would you like to do?</h2>
-<div class="library-grid">
-<section id="predict-breeding-values" class="level3 library-card">
-<h3 class="anchored" data-anchor-id="predict-breeding-values"><a href="../gsuite/docs/evaluation-models.html">Predict breeding values</a></h3>
-<p>Choose a model for your records and try a five-trait example.</p>
-</section>
-<section id="analyse-genomic-data-in-r" class="level3 library-card">
-<h3 class="anchored" data-anchor-id="analyse-genomic-data-in-r"><a href="../gsuite/tutorials.html">Analyse genomic data in R</a></h3>
-<p>Find a tutorial on genotype preparation, association mapping, genomic prediction or pathways.</p>
-</section>
-<section id="software-availability" class="level3 library-card">
-<h3 class="anchored" data-anchor-id="software-availability"><a href="../gsuite/downloads.html">Get the software</a></h3>
-<p>Install the public R packages or check access to the licensed standalone application.</p>
-</section>
+<div class="wrap">
+<header><a class="brand" href="#home" aria-label="GeneSuite home"><svg viewbox="0 0 26 34" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 1C4 15 22 19 22 33M22 1C22 15 4 19 4 33M6 7H20M8 12H18M8 22H18M6 27H20"></path></svg>GeneSuite</a><nav aria-label="Main navigation"><a href="#platform">The platform</a><a href="#software">Software</a><a href="#example">In practice</a><a class="nav-contact" href="https://psoerensen.github.io/gtools/help.html">Help &amp; support</a></nav></header></div>
+<main id="quarto-document-content" class="content"><header id="title-block-header" class="quarto-title-block"><h1 class="title">gsuite</h1></header>
+<div class="wrap"><div id="home">
+<section id="what-can-gsuite-do" class="hero" aria-labelledby="hero-title">
+<svg class="hero-art" viewbox="0 0 430 470" fill="none" aria-hidden="true"><defs><lineargradient id="strand" x1="80" y1="0" x2="360" y2="470" gradientunits="userSpaceOnUse"><stop stop-color="#d7ee9c"></stop><stop offset="1" stop-color="#68a588" stop-opacity=".2"></stop></lineargradient></defs><g stroke="url(#strand)"><path d="M90 -20C90 90 340 115 340 235S90 365 90 490M340 -20C340 90 90 115 90 235S340 365 340 490" stroke-width="2"></path><path d="M100 20H330M120 45H310M152 70H278M190 95H240M190 140H240M150 165H280M120 190H310M100 215H330M90 240H340M100 265H330M120 290H310M150 315H280M190 340H240M190 385H240M150 410H280M120 435H310" stroke-opacity=".55"></path></g><g fill="#d7ee9c"><circle cx="90" cy="240" r="5"></circle><circle cx="310" cy="190" r="5"></circle><circle cx="150" cy="315" r="4"></circle><circle cx="278" cy="70" r="4"></circle></g></svg>
+<div class="hero-copy"><p class="eyebrow">Statistical genetics. Connected.</p><h1 id="hero-title">From genetic data<br>to <em>better decisions.</em></h1><p class="intro">Tools for genetic evaluation, genomic analysis and simulation. Built for researchers and breeding teams, with the science open to inspection.</p></div>
+<p class="path-label">Choose how you want to work</p>
+<div id="software-availability" class="entrances">
+<article class="entrance primary"><span class="tag">For genetic evaluation · Licensed software</span><h2>Standalone application</h2><p>Estimate variance components and predict breeding values with a dedicated mixed-model application.</p><a class="button" href="docs/evaluation-models.html">Explore the application</a></article>
+<article class="entrance"><span class="tag">For genomic research · Public packages</span><h2>R packages</h2><p>Bring focused tools for association, fine-mapping, genomic prediction and more into your R workflow.</p><a class="button" href="downloads.html">Explore the R packages</a></article>
+</div></section>
+</div></div>
+<section class="overview" id="platform"><div class="wrap"><div class="section-top"><div><p class="eyebrow">The platform we are building</p><h2>A connected workflow.<br>Your data stays yours.</h2></div><p>Our direction is an end-to-end breeding platform. Each breeding organisation will manage its own pedigree, phenotype and genotype records in a private database. Individual components are available today; the connected platform is in development.</p></div><div class="flow">
+<article class="step"><svg viewbox="0 0 26 26" aria-hidden="true"><ellipse cx="13" cy="6" rx="9" ry="4"></ellipse><path d="M4 6V20C4 25 22 25 22 20V6M4 13C4 18 22 18 22 13"></path></svg><h3>Organise the data</h3><p>Connect pedigrees, phenotypes and genotypes with clear provenance.</p></article>
+<article class="step"><svg viewbox="0 0 26 26" aria-hidden="true"><path d="M3 22H24M5 22V14H9V22M11 22V8H15V22M17 22V3H21V22"></path></svg><h3>Evaluate candidates</h3><p>Estimate genetic parameters and predict breeding values.</p></article>
+<article class="step"><svg viewbox="0 0 26 26" aria-hidden="true"><path d="M5 5L13 13L21 5M13 13V23"></path><circle cx="5" cy="4" r="3"></circle><circle cx="21" cy="4" r="3"></circle><circle cx="13" cy="22" r="3"></circle></svg><h3>Plan the next generation</h3><p>Connect predictions to mating or crossing plans and simulation.</p></article>
+<article class="step"><svg viewbox="0 0 26 26" aria-hidden="true"><path d="M3 3V23H24M6 18L11 12L16 15L23 5"></path></svg><h3>Understand progress</h3><p>Follow genetic gain, diversity and results across generations.</p></article>
+</div></div></section>
+<section class="details wrap" id="software"><span id="explore-gsuite"></span><div class="section-top"><div><p class="eyebrow">Two ways into GeneSuite</p><h2>Choose the tools<br>for your work.</h2></div><p>A dedicated application for genetic evaluation, and focused R packages for research. Public guides explain methods, access conditions and qualification limits.</p></div>
+<div class="product-grid">
+<article class="product" id="standalone"><p class="eyebrow">Standalone application</p><h3>Genetic evaluation, at scale.</h3><p>Work with mixed models for animal and plant populations using documented model specifications and reproducible analysis recipes.</p><ul><li>Variance component estimation</li><li>Breeding value prediction</li><li>Documented YAML model recipes</li></ul><div class="links"><a href="docs/evaluation-models.html">Browse model guides</a><a href="docs/distribution-policy.html">Software access &amp; licensing</a></div></article>
+<article class="product" id="r-packages"><p class="eyebrow">R packages</p><h3>Build your own analysis.</h3><p>Use individual-level data or GWAS summary statistics in focused packages. Check release status and method coverage for each package.</p><ul><li>Association and fine-mapping: glma, gmap</li><li>Prediction and Bayesian analysis: gscore, gbayes</li><li>Genetic correlation and enrichment: gcorr, gsea</li></ul><div class="links"><a href="downloads.html">Explore package access</a><a href="tutorials.html">Read the tutorials</a></div></article>
 </div>
-<details id="explore-gsuite">
-<summary>
-Methods, validation and technical reference
-</summary>
-<ul>
-<li><a href="../gsuite/guides.html">Method guides</a> and <a href="../gsuite/docs/teaching/mixed-model-user-reference.html">mixed-model theory</a></li>
-<li><a href="../gsuite/docs/model-catalog.html">Model catalogue</a> and <a href="../gsuite/docs/methods.html#capability-overview">R capabilities</a></li>
-<li><a href="../gsuite/qualifications.html">Software validation</a> and <a href="../gsuite/benchmarks.html">runtime benchmarks</a></li>
-<li><a href="../gsuite/docs/architecture.html">Library architecture</a> and <a href="../gsuite/docs/distribution-policy.html">software access</a></li>
-</ul>
-</details>
-
-
+<article class="example" id="example"><div><p class="eyebrow">In practice · gpct</p><h3>Genomic prediction<br>in cattle and maize.</h3><p>A concrete starting point: compare prediction methods on shared validation folds and inspect accuracy, calibration, runtime and memory use.</p><a href="https://psoerensen.github.io/gpct/">Explore the prediction benchmark</a></div><div class="example-right"><p>The wider ecosystem connects this work with simulation in <strong>gsim</strong> and genomic association and annotation in <strong>gact</strong>.</p><div class="links"><a href="https://psoerensen.github.io/gsim/">Discover gsim</a><a href="https://psoerensen.github.io/gact/">Discover gact</a></div></div></article>
 </section>
+</main>
+<div class="wrap"><footer><span>GeneSuite · Tools for statistical genetics</span><span><a href="guides.html">Method guides</a> · <a href="qualifications.html">Software validation</a> · <a href="benchmarks.html">Benchmarks</a> · <a href="docs/architecture.html">Architecture</a> · <a href="docs/methods.html#capability-overview">R capabilities</a> · <a href="docs/teaching/mixed-model-user-reference.html">Theory</a> · <a href="https://psoerensen.github.io/gtools/">gtools</a></span></footer></div>
 
-</main> <!-- /main -->
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
+    const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+    tabsets.forEach(function(tabset) {
+      const tabby = new Tabby('#' + tabset.id);
+    });
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {
@@ -306,7 +181,7 @@ Methods, validation and technical reference
         },
         interactive: true,
         interactiveBorder: 10,
-        theme: 'quarto',
+        theme: 'light-border',
         placement: 'bottom-start',
       };
       if (contentFn) {
@@ -606,20 +481,6 @@ Methods, validation and technical reference
     }
   });
   </script>
-</div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-<p>gsuite: seven public R packages. Standalone application: licence required. Mixed-model R packaging is deferred. gsim and gact are public. Teaching materials: gteach.</p>
-</div>
-    <div class="nav-footer-center">
-      &nbsp;
-    </div>
-    <div class="nav-footer-right">
-      &nbsp;
-    </div>
-  </div>
-</footer>
 
 
 
