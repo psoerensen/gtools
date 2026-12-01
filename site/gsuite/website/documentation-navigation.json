@@ -1,0 +1,244 @@
+{
+  "groups": {
+    "standalone": [
+      "Standalone application",
+      [
+        [
+          "Start here",
+          "standalone.html"
+        ],
+        [
+          "Access and installation",
+          "docs/standalone-installation.html"
+        ],
+        [
+          "First analysis",
+          "docs/standalone.html"
+        ],
+        [
+          "Choose a model",
+          "docs/evaluation-models.html"
+        ],
+        [
+          "Inputs and model recipes",
+          "docs/standalone-models.html"
+        ],
+        [
+          "Results and diagnostics",
+          "docs/standalone-results.html"
+        ],
+        [
+          "YAML reference",
+          "docs/model-yaml-proposal.html"
+        ]
+      ]
+    ],
+    "r": [
+      "R packages",
+      [
+        [
+          "Start here",
+          "r-packages.html"
+        ],
+        [
+          "Install packages",
+          "downloads.html"
+        ],
+        [
+          "Data and LD (gbase)",
+          "docs/package-tutorials/gbase.html"
+        ],
+        [
+          "Association (glma)",
+          "docs/package-tutorials/glma.html"
+        ],
+        [
+          "Bayesian regression (gbayes)",
+          "docs/package-tutorials/gbayes.html"
+        ],
+        [
+          "Genetic correlation (gcorr)",
+          "docs/package-tutorials/gcorr.html"
+        ],
+        [
+          "Fine-mapping (gmap)",
+          "docs/package-tutorials/gmap.html"
+        ],
+        [
+          "Scoring (gscore)",
+          "docs/package-tutorials/gscore.html"
+        ],
+        [
+          "Genes and pathways (gsea)",
+          "docs/package-tutorials/gsea.html"
+        ]
+      ]
+    ],
+    "examples": [
+      "Learn through examples",
+      [
+        [
+          "All tutorials",
+          "tutorials.html"
+        ],
+        [
+          "Shared tutorial dataset",
+          "docs/package-tutorials/overview.html"
+        ],
+        [
+          "Association analysis",
+          "docs/glma-workflow.html"
+        ],
+        [
+          "Summary-statistic analysis",
+          "docs/summary-statistic-workflow.html"
+        ]
+      ]
+    ],
+    "theory": [
+      "Understand the methods",
+      [
+        [
+          "Theory overview",
+          "docs/teaching/mixed-model-user-reference.html"
+        ],
+        [
+          "Mixed-model refresher",
+          "docs/teaching/mixed-model-foundations.html"
+        ],
+        [
+          "Prediction and uncertainty",
+          "docs/teaching/prediction-and-uncertainty.html"
+        ],
+        [
+          "Variance estimation",
+          "docs/teaching/variance-component-inference.html"
+        ],
+        [
+          "Genomic models",
+          "docs/teaching/genomic-models.html"
+        ],
+        [
+          "Bibliography",
+          "docs/teaching/references.html"
+        ]
+      ]
+    ],
+    "evidence": [
+      "Check the evidence",
+      [
+        [
+          "Validation overview",
+          "qualifications.html"
+        ],
+        [
+          "Benchmarks",
+          "benchmarks.html"
+        ],
+        [
+          "Standalone validation",
+          "docs/standalone-validation.html"
+        ],
+        [
+          "Current limits",
+          "docs/status.html"
+        ]
+      ]
+    ],
+    "reference": [
+      "Technical reference",
+      [
+        [
+          "Reference overview",
+          "reference.html"
+        ],
+        [
+          "Method and preparation guides",
+          "guides.html"
+        ],
+        [
+          "Model catalogue",
+          "docs/model-catalog.html"
+        ],
+        [
+          "R capabilities",
+          "docs/methods.html#capability-overview"
+        ],
+        [
+          "Architecture",
+          "docs/architecture.html"
+        ],
+        [
+          "Complete index",
+          "docs/README.html"
+        ]
+      ]
+    ],
+    "ai": [
+      "AI assistant & Help",
+      [
+        [
+          "The GeneSuite vision",
+          "ai-assistant.html"
+        ],
+        [
+          "Analysis with an assistant",
+          "docs/analysis-with-an-assistant.html"
+        ],
+        [
+          "Development with an assistant",
+          "docs/model-development-with-an-assistant.html"
+        ]
+      ]
+    ]
+  },
+  "hubs": {
+    "documentation.html": [
+      "Documentation",
+      "reference"
+    ],
+    "standalone.html": [
+      "Standalone application",
+      "standalone"
+    ],
+    "r-packages.html": [
+      "R packages",
+      "r"
+    ],
+    "reference.html": [
+      "Technical reference",
+      "reference"
+    ],
+    "ai-assistant.html": [
+      "AI-assisted analysis and development",
+      "ai"
+    ]
+  },
+  "top_navigation": [
+    [
+      "Home",
+      "/gsuite/",
+      "home"
+    ],
+    [
+      "Standalone application",
+      "/gsuite/standalone.html",
+      "standalone"
+    ],
+    [
+      "R packages",
+      "/gsuite/r-packages.html",
+      "r"
+    ],
+    [
+      "Documentation",
+      "/gsuite/documentation.html",
+      "docs"
+    ],
+    [
+      "AI assistant & Help",
+      "/gsuite/ai-assistant.html",
+      "ai"
+    ]
+  ]
+}

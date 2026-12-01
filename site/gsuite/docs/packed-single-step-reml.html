@@ -1,5 +1,4 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<!doctype html><html lang="en"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.10.18">
@@ -64,12 +63,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </style>
 
 
-<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+
+
 <script src="../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+
+
+
 <meta name="quarto:offset" content="../../">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -111,96 +110,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <link rel="stylesheet" href="../../gsuite/website/styles.css">
-</head>
-
-<body class="nav-fixed quarto-light">
-
-<div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../../index.html">
-    <span class="navbar-title">gtools</span>
-    </a>
-  </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../../index.html">
-<span class="menu-text">Home</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../../gsuite/index.html">
-<span class="menu-text">gsuite</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gsim/">
-<span class="menu-text">gsim</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gact/">
-<span class="menu-text">gact</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gpct/">
-<span class="menu-text">gpct</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="https://psoerensen.github.io/gteach/">
-<span class="menu-text">gteach</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../../help.html#help-me-use-gsuite">
-<span class="menu-text">Help me use gsuite</span></a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="../../help.html#report-a-bug-or-suggest-a-feature">
-<span class="menu-text">Report a bug or suggest a feature</span></a>
-  </li>
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="https://github.com/psoerensen/gtools">
-<span class="menu-text">GitHub</span></a>
-  </li>
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-</div>
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
-<!-- sidebar -->
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-
-  <ul>
-  <li><a href="#reml-through-packed-sssnpblup-equations" id="toc-reml-through-packed-sssnpblup-equations" class="nav-link active" data-scroll-target="#reml-through-packed-sssnpblup-equations">REML through packed ssSNPBLUP equations</a>
-  <ul class="collapse">
-  <li><a href="#model-and-computation" id="toc-model-and-computation" class="nav-link" data-scroll-target="#model-and-computation">Model and computation</a></li>
-  <li><a href="#exact-ai-reml-in-animal-equations-from-the-same-plink-inputs" id="toc-exact-ai-reml-in-animal-equations-from-the-same-plink-inputs" class="nav-link" data-scroll-target="#exact-ai-reml-in-animal-equations-from-the-same-plink-inputs">Exact AI-REML in animal equations from the same PLINK inputs</a></li>
-  <li><a href="#packed-covariance-estimation" id="toc-packed-covariance-estimation" class="nav-link" data-scroll-target="#packed-covariance-estimation">Packed covariance estimation</a></li>
-  <li><a href="#yaml-controls" id="toc-yaml-controls" class="nav-link" data-scroll-target="#yaml-controls">YAML controls</a></li>
-  <li><a href="#rhe-initialization-and-average-information" id="toc-rhe-initialization-and-average-information" class="nav-link" data-scroll-target="#rhe-initialization-and-average-information">RHE initialization and average information</a></li>
-  <li><a href="#results-and-qualification" id="toc-results-and-qualification" class="nav-link" data-scroll-target="#results-and-qualification">Results and qualification</a></li>
-  <li><a href="#explicit-stochastic-ai-precision" id="toc-explicit-stochastic-ai-precision" class="nav-link" data-scroll-target="#explicit-stochastic-ai-precision">Explicit stochastic AI precision</a></li>
-  <li><a href="#optional-restricted-likelihood-change" id="toc-optional-restricted-likelihood-change" class="nav-link" data-scroll-target="#optional-restricted-likelihood-change">Optional restricted-likelihood change</a></li>
-  <li><a href="#additional-effects-and-random-regression-covariances" id="toc-additional-effects-and-random-regression-covariances" class="nav-link" data-scroll-target="#additional-effects-and-random-regression-covariances">Additional effects and random-regression covariances</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
-<!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<link rel="stylesheet" href="../website/documentation.css"></head><body class="docs-layout" data-gsuite-layout="1"><header class="dp-header"><div class="dp-header-inner"><a class="dp-brand" href="../"><svg viewBox="0 0 26 34" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 1C4 15 22 19 22 33M22 1C22 15 4 19 4 33M6 7H20M8 12H18M8 22H18M6 27H20"/></svg>GeneSuite</a><nav class="dp-topnav" aria-label="Main navigation"><a href="../">Home</a><a href="../standalone.html">Standalone application</a><a href="../r-packages.html">R packages</a><a href="../documentation.html" aria-current="page">Documentation</a><a href="../ai-assistant.html">AI assistant &amp; Help</a></nav><div class="dp-search"><label class="dp-sr" for="dp-search">Search documentation</label><input id="dp-search" type="search" placeholder="Search documentation…" autocomplete="off" data-search-index="../../search.json" data-site-root="../../"><div class="dp-search-results" aria-live="polite" hidden></div></div></div></header><div id="quarto-content" class="dp-layout"><aside class="dp-side"><details class="dp-browse" open><summary>Browse documentation</summary><a class="dp-side-home" href="../documentation.html">Documentation overview</a><details class="dp-group"><summary>Standalone application</summary><a href="../standalone.html">Start here</a><a href="standalone-installation.html">Access and installation</a><a href="standalone.html">First analysis</a><a href="evaluation-models.html">Choose a model</a><a href="standalone-models.html">Inputs and model recipes</a><a href="standalone-results.html">Results and diagnostics</a><a href="model-yaml-proposal.html">YAML reference</a></details><details class="dp-group"><summary>R packages</summary><a href="../r-packages.html">Start here</a><a href="../downloads.html">Install packages</a><a href="package-tutorials/gbase.html">Data and LD (gbase)</a><a href="package-tutorials/glma.html">Association (glma)</a><a href="package-tutorials/gbayes.html">Bayesian regression (gbayes)</a><a href="package-tutorials/gcorr.html">Genetic correlation (gcorr)</a><a href="package-tutorials/gmap.html">Fine-mapping (gmap)</a><a href="package-tutorials/gscore.html">Scoring (gscore)</a><a href="package-tutorials/gsea.html">Genes and pathways (gsea)</a></details><details class="dp-group"><summary>Learn through examples</summary><a href="../tutorials.html">All tutorials</a><a href="package-tutorials/overview.html">Shared tutorial dataset</a><a href="glma-workflow.html">Association analysis</a><a href="summary-statistic-workflow.html">Summary-statistic analysis</a></details><details class="dp-group"><summary>Understand the methods</summary><a href="teaching/mixed-model-user-reference.html">Theory overview</a><a href="teaching/mixed-model-foundations.html">Mixed-model refresher</a><a href="teaching/prediction-and-uncertainty.html">Prediction and uncertainty</a><a href="teaching/variance-component-inference.html">Variance estimation</a><a href="teaching/genomic-models.html">Genomic models</a><a href="teaching/references.html">Bibliography</a></details><details class="dp-group"><summary>Check the evidence</summary><a href="../qualifications.html">Validation overview</a><a href="../benchmarks.html">Benchmarks</a><a href="standalone-validation.html">Standalone validation</a><a href="status.html">Current limits</a></details><details class="dp-group" open><summary>Technical reference</summary><a href="../reference.html">Reference overview</a><a href="../guides.html">Method and preparation guides</a><a href="model-catalog.html">Model catalogue</a><a href="methods.html#capability-overview">R capabilities</a><a href="architecture.html">Architecture</a><a href="README.html">Complete index</a></details><details class="dp-group"><summary>AI assistant &amp; Help</summary><a href="../ai-assistant.html">The GeneSuite vision</a><a href="analysis-with-an-assistant.html">Analysis with an assistant</a><a href="model-development-with-an-assistant.html">Development with an assistant</a></details><div class="dp-side-footer"><a href="../../help.html">Help and requests</a></div></details></aside><main class="content dp-main" id="quarto-document-content"><div class="dp-crumbs"><a href="../documentation.html">Documentation</a> / Technical reference</div><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
@@ -325,8 +235,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 </section>
 
-</main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
+<div class="dp-page-footer"><a href="../documentation.html">Explore the documentation</a><a href="../ai-assistant.html">Work with the AI assistant</a></div></main><aside class="dp-toc" aria-label="On this page"><strong>On this page</strong><a href="#model-and-computation">Model and computation</a><a href="#exact-ai-reml-in-animal-equations-from-the-same-plink-inputs">Exact AI-REML in animal equations from the same PLINK inputs</a><a href="#packed-covariance-estimation">Packed covariance estimation</a><a href="#yaml-controls">YAML controls</a><a href="#rhe-initialization-and-average-information">RHE initialization and average information</a><a href="#results-and-qualification">Results and qualification</a><a href="#explicit-stochastic-ai-precision">Explicit stochastic AI precision</a><a href="#optional-restricted-likelihood-change">Optional restricted-likelihood change</a><a href="#additional-effects-and-random-regression-covariances">Additional effects and random-regression covariances</a></aside></div><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
     const anchorJS = new window.AnchorJS();
@@ -725,23 +634,4 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       }
     }
   });
-  </script>
-</div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-<p>gsuite: seven public R packages. Standalone application: licence required. Mixed-model R packaging is deferred. gsim and gact are public. Teaching materials: gteach.</p>
-</div>
-    <div class="nav-footer-center">
-      &nbsp;
-    </div>
-    <div class="nav-footer-right">
-      &nbsp;
-    </div>
-  </div>
-</footer>
-
-
-
-
-</body></html>
+  </script><script src="../website/documentation.js" defer></script></body></html>
