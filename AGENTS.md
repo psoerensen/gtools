@@ -2,30 +2,19 @@
 
 ## Git workflow
 
-Use the primary checkout on `main` unless the user explicitly asks otherwise.
-Do not create or switch branches or worktrees, including temporary ones,
-without explicit user approval. If the checkout is unexpectedly on another
-branch, report its actual name and preserve all edits before resolving it
-with the user.
-
-Before changing Git state, check the checkout path, branch and uncommitted
-edits. Preserve existing edits. Commit and push only when the user explicitly
-requests those actions.
-
-After Git operations, report the actual branch name, whether uncommitted
-changes remain, and whether the branch is synchronized with GitHub. Do not
-use vague wording such as "your current branch" without naming it. Distinguish
-local commits from changes that have been pushed.
+Use the primary `main` checkout. Check path, branch, HEAD, index and
+worktree before Git changes. Report an unexpected branch and preserve all
+edits. Branch or worktree creation and switching, commits and pushes require
+explicit approval. After Git operations, report the branch, remaining edits
+and synchronization with GitHub.
 
 ## Ecosystem orientation
 
-For cross-repository work, read the optional local
-[agent overview](../gfactory/docs/agent-overview.md), then only the relevant
-owner contract and current source. It gives ownership, reuse links and current
-priorities; this repository retains its own interfaces and build instructions.
-If private gfactory is absent, continue with local guidance; do not fetch it or
-make builds, tests, runtime, public evidence or website rendering depend on it.
-A cross-repository link does not authorize edits in another repository.
+For cross-repository development, read the local [Gfactory agent overview](../gfactory/docs/agent-overview.md)
+and the applicable `AGENTS.md` in each affected owner repository before editing
+that repository. Read the relevant owner contract and current source. Keep
+private coordination material out of builds, tests, runtime, public evidence
+and website rendering.
 
 ## Local responsibility
 
@@ -44,6 +33,6 @@ this AGENTS.md. If the source checkout is unavailable, review the snapshot
 and report needed source corrections; do not invent a render/build dependency.
 Use `git diff --check` for local edits. No native build is needed.
 
-Preserve unrelated changes. Do not commit or push unless requested. A push to
-main affecting site/ or the Pages workflow deploys the website; it does not
-release software. Never copy private source, reports or archive content into site/.
+Preserve unrelated changes. A push to `main` affecting `site/` or the Pages
+workflow deploys the website only. Keep private source, reports and archive
+content out of `site/`.
