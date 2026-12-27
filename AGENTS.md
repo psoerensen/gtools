@@ -52,3 +52,16 @@ Use `git diff --check` for local edits. No native build is needed.
 Preserve unrelated changes. A push to `main` affecting `site/` or the Pages
 workflow deploys the website only. Keep private source, reports and archive
 content out of `site/`.
+
+## Research priorities
+
+Before substantial methodological work consult the Gfactory master research
+roadmap (gfactory/docs/research-roadmap.md). Check the active priority,
+evidence, dependencies and remaining objectives. Reuse ecosystem capabilities.
+Keep one primary investigation. Parallel work is limited to compatible subtasks
+or independent maintenance. Preserve ongoing work, history and replay evidence.
+Log ideas in the backlog. Evaluate and close the priority before advancing.
+Use main by default. Additional branches or worktrees require explicit approval.
+Make coherent commits and pushes at verified milestones when authorized.
+Keep gact independent and preserve the gminer coordinator and drones.
+Unrelated development continues under local rules.
